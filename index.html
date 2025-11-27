@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CharmingVoice.ai - Premium AI Voice Training for Women</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">CharmingVoice.ai</div>
+            <ul class="nav-links">
+                <li><a href="#voicescan">VoiceScan™</a></li>
+                <li><a href="#training">Training</a></li>
+                <li><a href="#coach">AI Coach</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#before-after">Hear the Difference</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Elegance you can hear.</h1>
+            <p class="hero-subtitle">Transform your voice with our premium AI-powered training platform designed exclusively for women who want to communicate with confidence, charm, and authenticity.</p>
+            <button class="cta-button" onclick="scrollToVoiceScan()">Start Your VoiceScan™</button>
+        </div>
+        <div class="hero-accent"></div>
+    </section>
+
+    <!-- Product Overview -->
+    <section class="product-overview">
+        <div class="container">
+            <h2 class="section-title">What is CharmingVoice.ai?</h2>
+            <div class="overview-grid">
+                <div class="overview-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>AI-Powered Analysis</h3>
+                    <p>Our advanced AI analyzes your tone, pace, clarity, and emotional resonance in real-time.</p>
+                </div>
+                <div class="overview-card">
+                    <div class="card-icon">✨</div>
+                    <h3>Daily Training</h3>
+                    <p>Just 5 minutes a day to master tone, vocabulary, charm, and breathwork techniques.</p>
+                </div>
+                <div class="overview-card">
+                    <div class="card-icon">📈</div>
+                    <h3>Personalized Coaching</h3>
+                    <p>Meet Vivienne, your personal AI coach who adapts to your goals and learning style.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VoiceScan™ Section -->
+    <section id="voicescan" class="voicescan">
+        <div class="container">
+            <div class="voicescan-content">
+                <div class="voicescan-text">
+                    <h2 class="section-title">VoiceScan™: Know Your Voice</h2>
+                    <p>Our proprietary VoiceScan™ technology analyzes your voice across multiple dimensions:</p>
+                    <ul class="voicescan-features">
+                        <li><strong>Tone Clarity:</strong> How clear and resonant your voice is</li>
+                        <li><strong>Pace & Rhythm:</strong> Your speaking speed and natural cadence</li>
+                        <li><strong>Emotional Resonance:</strong> The feeling your voice conveys</li>
+                        <li><strong>Confidence Index:</strong> Measured by vocal stability and presence</li>
+                        <li><strong>Charm Score:</strong> Your unique voice personality</li>
+                    </ul>
+                    <button class="secondary-button" onclick="triggerVoiceScan()">Get Your VoiceScan™ Analysis</button>
+                </div>
+                <div class="voicescan-visual">
+                    <div class="score-display">
+                        <div class="score-box">
+                            <div class="score-label">Your Charm Score</div>
+                            <div class="score-number" id="charmScore">0</div>
+                            <div class="score-unit">/100</div>
+                        </div>
+                        <div class="score-details">
+                            <div class="detail-bar">
+                                <span>Tone</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" id="toneFill" style="width: 0%"></div>
+                                </div>
+                            </div>
+                            <div class="detail-bar">
+                                <span>Clarity</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" id="clarityFill" style="width: 0%"></div>
+                                </div>
+                            </div>
+                            <div class="detail-bar">
+                                <span>Confidence</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" id="confidenceFill" style="width: 0%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Training Section -->
+    <section id="training" class="training">
+        <div class="container">
+            <h2 class="section-title">Daily 5-Minute Training</h2>
+            <p class="section-subtitle">Master the essentials of elegant communication</p>
+            <div class="training-grid">
+                <div class="training-card">
+                    <div class="training-icon">🎵</div>
+                    <h3>Tone Mastery</h3>
+                    <p>Learn to control vocal warmth, depth, and resonance. Master the micro-expressions of your voice that convey confidence and grace.</p>
+                    <span class="lesson-time">5 min</span>
+                </div>
+                <div class="training-card">
+                    <div class="training-icon">📚</div>
+                    <h3>Vocabulary & Articulation</h3>
+                    <p>Expand your expressive vocabulary and perfect your articulation. Speak with precision and elegance in every conversation.</p>
+                    <span class="lesson-time">5 min</span>
+                </div>
+                <div class="training-card">
+                    <div class="training-icon">✨</div>
+                    <h3>Charm & Personality</h3>
+                    <p>Develop your unique vocal personality. Learn the subtle techniques that make conversations memorable and engaging.</p>
+                    <span class="lesson-time">5 min</span>
+                </div>
+                <div class="training-card">
+                    <div class="training-icon">💨</div>
+                    <h3>Breathwork & Support</h3>
+                    <p>Master breath control for powerful, steady speech. Breathing is the foundation of every beautiful voice.</p>
+                    <span class="lesson-time">5 min</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Coach Section -->
+    <section id="coach" class="ai-coach">
+        <div class="container">
+            <div class="coach-content">
+                <div class="coach-image">
+                    <div class="coach-avatar">V</div>
+                </div>
+                <div class="coach-text">
+                    <h2 class="section-title">Meet Vivienne</h2>
+                    <p class="coach-subtitle">Your Personal AI Voice Coach</p>
+                    <p>Vivienne is more than just a coach—she's your personal guide on the journey to vocal excellence. With AI-powered insights and a deep understanding of voice science, Vivienne:</p>
+                    <ul class="coach-features">
+                        <li>Provides real-time feedback during your training sessions</li>
+                        <li>Adapts lessons to your unique voice and learning pace</li>
+                        <li>Celebrates your progress and keeps you motivated</li>
+                        <li>Offers personalized exercises based on your goals</li>
+                        <li>Available 24/7 for questions and guidance</li>
+                    </ul>
+                    <p class="coach-quote">"Your voice is your signature. Let me help you make it unforgettable."</p>
+                    <p class="coach-quote-author">— Vivienne</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before & After Section -->
+    <section id="before-after" class="before-after">
+        <div class="container">
+            <h2 class="section-title">Hear the Difference</h2>
+            <p class="section-subtitle">Real transformations in real voice</p>
+            <div class="samples-grid">
+                <div class="sample-card">
+                    <h3>Sarah's Journey</h3>
+                    <p class="sample-subtitle">Corporate Professional</p>
+                    <div class="audio-container">
+                        <div class="audio-player">
+                            <button class="play-button" onclick="playSample('before')">▶</button>
+                            <div class="audio-label">Before</div>
+                        </div>
+                        <span class="arrow">→</span>
+                        <div class="audio-player">
+                            <button class="play-button" onclick="playSample('after')">▶</button>
+                            <div class="audio-label">After</div>
+                        </div>
+                    </div>
+                    <p class="sample-text">"I gained clarity and confidence. My voice now matches my expertise."</p>
+                </div>
+                <div class="sample-card">
+                    <h3>Emma's Transformation</h3>
+                    <p class="sample-subtitle">Sales & Communications</p>
+                    <div class="audio-container">
+                        <div class="audio-player">
+                            <button class="play-button" onclick="playSample('before')">▶</button>
+                            <div class="audio-label">Before</div>
+                        </div>
+                        <span class="arrow">→</span>
+                        <div class="audio-player">
+                            <button class="play-button" onclick="playSample('after')">▶</button>
+                            <div class="audio-label">After</div>
+                        </div>
+                    </div>
+                    <p class="sample-text">"People take me more seriously now. My voice is powerful yet approachable."</p>
+                </div>
+                <div class="sample-card">
+                    <h3>Maya's Success</h3>
+                    <p class="sample-subtitle">Executive Leadership</p>
+                    <div class="audio-container">
+                        <div class="audio-player">
+                            <button class="play-button" onclick="playSample('before')">▶</button>
+                            <div class="audio-label">Before</div>
+                        </div>
+                        <span class="arrow">→</span>
+                        <div class="audio-player">
+                            <button class="play-button" onclick="playSample('after')">▶</button>
+                            <div class="audio-label">After</div>
+                        </div>
+                    </div>
+                    <p class="sample-text">"Presence. Authority. Warmth. I finally sound like the leader I am."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Simple, Transparent Pricing</h2>
+            <p class="section-subtitle">Choose the plan that fits your goals</p>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Essential</h3>
+                        <div class="pricing-amount">€19<span class="pricing-period">/month</span></div>
+                    </div>
+                    <p class="pricing-description">Perfect for getting started</p>
+                    <ul class="pricing-features">
+                        <li>✓ Daily 5-minute training sessions</li>
+                        <li>✓ Basic VoiceScan™ analysis</li>
+                        <li>✓ Access to all 4 training modules</li>
+                        <li>✓ Mobile app access</li>
+                        <li>✗ Vivienne AI Coach</li>
+                        <li>✗ Personalized feedback</li>
+                    </ul>
+                    <button class="pricing-button" onclick="selectPlan('Essential')">Start Free Trial</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="featured-badge">MOST POPULAR</div>
+                    <div class="pricing-header">
+                        <h3>Premium</h3>
+                        <div class="pricing-amount">€49<span class="pricing-period">/month</span></div>
+                    </div>
+                    <p class="pricing-description">Best for serious learners</p>
+                    <ul class="pricing-features">
+                        <li>✓ Daily 5-minute training sessions</li>
+                        <li>✓ Advanced VoiceScan™ analysis</li>
+                        <li>✓ Access to all 4 training modules</li>
+                        <li>✓ Mobile app access</li>
+                        <li>✓ Vivienne AI Coach (limited)</li>
+                        <li>✓ Weekly personalized feedback</li>
+                    </ul>
+                    <button class="pricing-button primary" onclick="selectPlan('Premium')">Start Free Trial</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Elite</h3>
+                        <div class="pricing-amount">€99<span class="pricing-period">/month</span></div>
+                    </div>
+                    <p class="pricing-description">For voice excellence</p>
+                    <ul class="pricing-features">
+                        <li>✓ Daily 5-minute training sessions</li>
+                        <li>✓ Elite VoiceScan™ analysis</li>
+                        <li>✓ Access to all 4 training modules</li>
+                        <li>✓ Mobile app access</li>
+                        <li>✓ Vivienne AI Coach (24/7)</li>
+                        <li>✓ Daily personalized feedback</li>
+                    </ul>
+                    <button class="pricing-button" onclick="selectPlan('Elite')">Start Free Trial</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Ready to Transform Your Voice?</h2>
+            <p>Start your VoiceScan™ today and discover your vocal potential in minutes.</p>
+            <button class="cta-button large" onclick="startVoiceScan()">Start Your VoiceScan™ Now</button>
+            <p class="cta-subtext">No credit card required. First analysis is completely free.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>CharmingVoice.ai</h4>
+                    <p>Premium AI voice training for women who want to communicate with confidence and elegance.</p>
+                </div>
+                <div class="footer-section">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="#voicescan">VoiceScan™</a></li>
+                        <li><a href="#training">Training</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h5>Resources</h5>
+                    <ul>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h5>Legal</h5>
+                    <ul>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CharmingVoice.ai. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
